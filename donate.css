@@ -1,0 +1,80 @@
+body
+{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #91af82;
+}
+
+.donate-section {
+  background-color: #f0f9f6;
+  padding: 40px 20px;
+  text-align: center;
+  border-radius: 8px;
+  margin: 40px auto;
+  max-width: 800px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.donate-section h2 {
+  font-size: 28px;
+  color: #3171a5;
+  margin-bottom: 10px;
+}
+
+.donate-section p {
+  font-size: 16px;
+  color: #333333;
+  margin-bottom: 20px;
+}
+
+.donate-actions {
+  margin: 30px 0;
+}
+
+.donate-button {
+  background-color: #1171c0;
+  color: rgb(31, 41, 179);
+  border: none;
+  padding: 12px 24px;
+  font-size: 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.donate-button:hover {
+  background-color: #0d5ba0;
+}
+
+.donate-link {
+  display: block;
+  margin-top: 10px;
+  color: #1171c0;
+  text-decoration: underline;
+  font-size: 14px;
+}
+
+.donate-options h3,
+.donate-impact h3 {
+  font-size: 22px;
+  color: #1171c0;
+  margin-top: 40px;
+}
+
+.donate-options ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.donate-options li {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.donate-impact p {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #444;
+}

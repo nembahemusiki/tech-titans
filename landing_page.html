@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CarePlay</title>
+  <link rel="stylesheet" href="landingstyle.css" />
+  
+</head>
+<body>
+
+  <header class="top-bar">
+    <nav>
+      <button class="menu-toggle" aria-label="Toggle menu" onclick="toggleMenu()">☰</button>
+      <a href="#" class="nav-link">Category</a>
+      <h1 class="brand">CAREPLAY</h1>
+      <div class="nav-icons">
+        <a href="#">🔍 Search</a>
+        <a href="#">🛒 Cart</a>
+        <a href="#">❤️ Wishlist</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Welcome to CarePlay</h2>
+      <p><em>Adaptive Toys & Tools for Children with Disabilities</em></p>
+    </section>
+
+    <section class="cta-section">
+      <button class="shop-button" onclick="toggleMenu()">🛍️ Shop Now</button>
+      <div class="media-box">
+        <p><strong>🎞️ Moving pictures of topics like ads</strong></p>
+      </div>
+    </section>
+
+    <hr />
+
+    <footer class="footer-links">
+      <a href="#">Careplay</a> |
+      <a href="#">Buy</a> |
+      <a href="#">About</a> |
+      <a href="#">Contact</a>
+    </footer>
+  </main>
+
+  <aside id="side-menu" class="side-menu" aria-hidden="true">
+    <div class="account-section">
+      <span>👤 MY ACCOUNT</span>
+      <span>🛒</span>
+      <span>❤️</span>
+    </div>
+
+    <h3>Shop by Category</h3>
+    <ul class="menu-list">
+      <li><a href="#">Home</a></li>
+      <li><a href="donate.html">Donate</a></li>
+      <li><a href="reviews.html">Reviews</a></li>
+      <li><a href="#">Track Delivery</a></li>
+      <li><a href="#">Help</a></li>
+    </ul>
+
+    <div class="auth-buttons">
+      <div class="login-section">
+        <h3>Already have an account?</h3>
+        <button><a href="login.html">Login</a></button>
+      </div>
+      <div class="register-section">
+        <h3>New to Care Play?</h3>
+        <button><a href="register.html">REGISTER</a></button>
+      </div>
+    </div>
+  </aside>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById("side-menu");
+      const isOpen = menu.classList.toggle("open");
+      menu.setAttribute("aria-hidden", !isOpen);
+    }
+
+    document.addEventListener("click", function(event) {
+      const menu = document.getElementById("side-menu");
+      const toggle = event.target.closest(".menu-toggle, .shop-button");
+      if (
+        menu.classList.contains("open") &&
+        !menu.contains(event.target) &&
+        !toggle
+      ) {
+        menu.classList.remove("open");
+        menu.setAttribute("aria-hidden", "true");
+      }
+    });
+  </script>
+
+</body>
+</html>

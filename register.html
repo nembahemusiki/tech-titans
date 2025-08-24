@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #054f58b0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    .form-box {
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      width: 320px;
+    }
+
+    .form-box h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .form-box label {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 5px;
+      display: block;
+    }
+
+    .form-box input {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      outline: none;
+      transition: border-color 0.3s;
+    }
+
+    .form-box input:focus {
+      border-color: #28a745;
+    }
+
+    .form-box button {
+      width: 100%;
+      padding: 10px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      background-color: #28a745;
+      color: #fff;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .form-box button:hover {
+      background-color: #1e7e34;
+    }
+
+    .form-box p {
+      text-align: center;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+
+    .form-box a {
+      color: #43744fbb;
+      text-decoration: none;
+    }
+
+    .form-box a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-box">
+    <h2>Register</h2>
+    <form>
+
+      <label for="reg-firstname">First Name</label>
+      <input type="text" id="reg-firstname" placeholder="enter first name" required>
+
+       <label for="reg-lastname">Last Name</label>
+      <input type="text" id="reg-surname" placeholder="enter last name" required>
+
+      <label for="reg-username">Username</label>
+      <input type="text" id="reg-username" placeholder="enter username" required>
+
+      <label for="reg-email">Email</label>
+      <input type="email" id="reg-email" placeholder="Enter your email" required>
+
+      <label for="reg-password">Password</label>
+      <input type="password" id="reg-password" placeholder="Create a password" required>
+
+      <label for="reg-confirm">Confirm Password</label>
+      <input type="password" id="reg-confirm" placeholder="Confirm your password" required>
+
+      <button type="submit">Register</button>
+    </form>
+    <p>Already have an account? <a href="login.html">Login here</a></p>
+  </div>
+</body>
+</html>
