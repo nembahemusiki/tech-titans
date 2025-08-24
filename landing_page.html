@@ -5,94 +5,249 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CarePlay</title>
   <link rel="stylesheet" href="landingstyle.css" />
-  
 </head>
 <body>
+  
+  <div class="top-bar">
+    <table width="100%" style="height: 100%;">
+      <tr>
+        <!-- ☰ Toggle -->
+        <td style="width: 10%; text-align: left; padding-left: 15px;">
+          <button onclick="toggleMenu()" style="font-size: 20px; background: none; border: none; cursor: pointer;">☰</button>
+        </td>
 
-  <header class="top-bar">
-    <nav>
-      <button class="menu-toggle" aria-label="Toggle menu" onclick="toggleMenu()">☰</button>
-      <a href="#" class="nav-link">Category</a>
-      <h1 class="brand">CAREPLAY</h1>
-      <div class="nav-icons">
-        <a href="#">🔍 Search</a>
-        <a href="#">🛒 Cart</a>
-        <a href="#">❤️ Wishlist</a>
+        <!-- Category -->
+        <td style="width: 15%; text-align: center;">
+          Category
+        </td>
+
+        <!-- CAREPLAY -->
+        <td style="width: 30%; text-align: center;">
+          <strong style="font-size: 32px;">CAREPLAY</strong>
+        </td>
+
+        <td style="width: 25%; text-align: right; padding-right: 20px;">
+          🔍 Search | <span id="open-cart" style="cursor:pointer">🛒 Cart</span> | ❤️ Wishlist
+        </td>
+      </tr>
+    </table>
+  </div>
+
+  <div id="side-menu" class="side-menu">
+    <span>👤 MY ACCOUNT</span>
+    <span>🛒</span>
+    <span>❤️</span>
+    
+    <div><h3>Shop by Category</h3></div>
+    <div>
+      <ul class="menu-list">
+        <li>Home</li>
+        <li>Donate</li>
+        <li>Reviews</li>
+        <li>Track Delivery</li>
+        <li>Help</li>
+      </ul>
+    </div>
+    
+    <div class="login-section">
+      <h3>Already have an account?</h3>
+      <button>Login</button>
+    </div>
+    <div class="register-section">
+      <h3>New to Care Play?</h3>
+      <button>Register</button>
+    </div>
+  </div>
+
+  <!-- =======================
+       CATALOG SECTION START
+       ======================= -->
+  <div class="catalog-section">
+    <h2>Adaptive Toys &amp; Tools</h2>
+
+    <!-- SENSORY -->
+    <h3 class="category-title">🧠 SENSORY TOOLS</h3>
+    <div class="catalog-grid">
+      <div class="catalog-item">
+        <img src="https://www.mle.co.za/cdn/shop/products/squeekers_500x.jpg?v=1654080720" alt="Textured Ball Set">
+        <h3>Textured Ball Set</h3>
+        <p class="price">R 300.00</p>
+        <p>Stimulates tactile senses with varying surfaces.</p>
+        <button>Add to Cart</button>
       </div>
-    </nav>
-  </header>
 
-  <main>
-    <section class="intro">
-      <h2>Welcome to CarePlay</h2>
-      <p><em>Adaptive Toys & Tools for Children with Disabilities</em></p>
-    </section>
-
-    <section class="cta-section">
-      <button class="shop-button" onclick="toggleMenu()">🛍️ Shop Now</button>
-      <div class="media-box">
-        <p><strong>🎞️ Moving pictures of topics like ads</strong></p>
+      <div class="catalog-item">
+        <img src="https://media.takealot.com/covers_images/9ede89b2a1bf45118b29c9d56118efbf/s-pdpxl.file" alt="Fidget Spinner Pack">
+        <h3>Fidget Spinner Pack</h3>
+        <p class="price">R 650.00</p>
+        <p>Great for relieving stress and improving focus.</p>
+        <button>Add to Cart</button>
       </div>
-    </section>
 
-    <hr />
+      <div class="catalog-item">
+        <img src="https://media.takealot.com/covers_images/abd5eccbeca94bd181c6c57ea0a556b8/s-pdpxl.file" alt="Sensory Play Mat">
+        <h3>Sensory Play Mat</h3>
+        <p class="price">R 1,000.00</p>
+        <p>Multi-textured mat for exploration and calm play.</p>
+        <button>Add to Cart</button>
+      </div>
 
-    <footer class="footer-links">
-      <a href="#">Careplay</a> |
-      <a href="#">Buy</a> |
-      <a href="#">About</a> |
-      <a href="#">Contact</a>
-    </footer>
-  </main>
+      <div class="catalog-item">
+        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQEkQ5dRUyEL_hBwZx9GIE94gjj3ovHbvcLPv_FcE9Et8NsND9z0x7-8DOyXYCa3TaX4v5pOAHuwytv8d42tixEcZwxPUrQYmLiI3aJVBPukuZp-VWCM-mVdlzdWrsbDVrdRv3f3VhfThA&usqp=CAc" alt="Chewable Necklace">
+        <h3>Chewable Necklace</h3>
+        <p class="price">R 199.99</p>
+        <p>Safe chewing tool for oral sensory stimulation.</p>
+        <button>Add to Cart</button>
+      </div>
 
-  <aside id="side-menu" class="side-menu" aria-hidden="true">
-    <div class="account-section">
-      <span>👤 MY ACCOUNT</span>
-      <span>🛒</span>
-      <span>❤️</span>
+      <div class="catalog-item">
+        <img src="https://media.takealot.com/covers_images/3943eee25f374bcc9249813f1dd0ca0f/s-pdpxl.file" alt="Weighted Lap Pad">
+        <h3>Weighted Lap Pad</h3>
+        <p class="price">R 395.00</p>
+        <p>Provides calming pressure to aid concentration.</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="catalog-item">
+        <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcS3C-fJFUwB5EX9S4fnh9YmZbhmVCDIccyn0CfpHlsOc83sH2rgUeqotnhTGXVTT2txXtDthKXpPdJ6GPe8dvac7lZEZ1SXzYkX7RBA6wZ0v6OXq_nzzB-KX840WqLwxRO53HyjhcV6JTo&usqp=CAc" alt="Stretchy Resistance Bands">
+        <h3>Stretchy Resistance Bands</h3>
+        <p class="price">R 19.00</p>
+        <p>Enhances strength and sensory feedback.</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="catalog-item">
+        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSei33t-TijADmDIdu-c9LZuCjWf8FagvvHrkGQOJ4Mewi0web0UDgS9hk_sZV0fwNWCZlHdd_1aHu00R-GxdarLYlG6_VvHGNHghLyK1cMdraBEcb9Ay2i&usqp=CAc" alt="Kinetic Sand">
+        <h3>Kinetic Sand</h3>
+        <p class="price">R 150.00</p>
+        <p>Moldable sand that encourages creative touch play.</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="catalog-item">
+        <img src="https://m.media-amazon.com/images/I/718+Q3IlAKL._AC_SY450_.jpg" alt="Vibrating Ball">
+        <h3>Vibrating Ball</h3>
+        <p class="price">R 500.00</p>
+        <p>Provides gentle vibration for calming stimulation.</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="catalog-item">
+        <img src="data:image/jpeg;base64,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" alt="Tactile Discs">
+        <h3>Tactile Discs</h3>
+        <p class="price">R 250.00</p>
+        <p>Encourages sensory exploration through textures.</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="catalog-item">
+        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcS4mtcdkb5IUeYDB6vVwJuFkFSV0WK-doKyWWrFkQqMfQbVAkX9NfsasoZHIzAnhkfEXmXAtSWgdwASMyEkklwfHfsN6nEXI6Jn_DdkXEYZH-N66W6u4tYhGA" alt="Sound Tube">
+        <h3>Sound Tube</h3>
+        <p class="price">R 150.00</p>
+        <p>Auditory sensory tool that reacts to movement.</p>
+        <button>Add to Cart</button>
+      </div>
     </div>
 
-    <h3>Shop by Category</h3>
-    <ul class="menu-list">
-      <li><a href="#">Home</a></li>
-      <li><a href="donate.html">Donate</a></li>
-      <li><a href="reviews.html">Reviews</a></li>
-      <li><a href="#">Track Delivery</a></li>
-      <li><a href="#">Help</a></li>
-    </ul>
-
-    <div class="auth-buttons">
-      <div class="login-section">
-        <h3>Already have an account?</h3>
-        <button><a href="login.html">Login</a></button>
+    <!-- VISUAL -->
+    <h3 class="category-title">👁️ Visual Tools</h3>
+    <div class="catalog-grid">
+      <div class="catalog-item">
+        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQgWkn956PpnU61xmU4WGcVlrqfmB_1iTcRrqSyf9o5DHIEvv0vbEutAUsglrfgBFwvzaCW3ty319LW5gaIrPZ-tE2BYgKlrYBQGL1AmlVUbE-fKQZnwqWX&usqp=CAc" alt="Light-Up Drawing Board">
+        <h3>Light-Up Drawing Board</h3>
+        <p class="price">R 390.00</p>
+        <p>Boosts visual tracking and creative skills.</p>
+        <button>Add to Cart</button>
       </div>
-      <div class="register-section">
-        <h3>New to Care Play?</h3>
-        <button><a href="register.html">REGISTER</a></button>
+
+      <div class="catalog-item">
+        <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTeQvX7M7AlroPQk43QiqQ8s080W9A1m1fLiEXp8ROtbyIx-GtSCZ9Ab99RbkplnlWIvf3rJ0Gi5H4KhRtJSuloj1lywV0G9tPZaOzraLWTLeUIAkFiyGPulmkJfp5Mad39dO5i3D5CZg&usqp=CAc" alt="High-Contrast Flashcards">
+        <h3>High-Contrast Flashcards</h3>
+        <p class="price">R 124.19</p>
+        <p>Ideal for low-vision learning and memory skills.</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="catalog-item">
+        <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQz8_PMfs2N89C4bAeeNRV-LvozRVy7UMCl9mGz-7vRlMiQu7gnV9mN2oAJmcOBjnWjJKuVk0dUlZ19BUOZBot7dCI5EOj41GeHKQ1vtWigIxrwrSDfOxxzE4-zlBmhvA&usqp=CAc" alt="Color Sorting Set">
+        <h3>Color Sorting Set</h3>
+        <p class="price">R 135.00</p>
+        <p>Helps identify colors and strengthens vision.</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="catalog-item">
+        <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQaSGFVcmzKtBGpaphJe1c3wAKt320j2bt_z03D1vNy_gZtn8vqFwid7ceNZvpzy9bKdLwfQKCXobN4AvqRRIKOHxIWc1dBZJ9jgVagmqbVVonepdOunwVM&usqp=CAc" alt="Glow-in-the-Dark Shapes">
+        <h3>Glow‑in‑the‑Dark Shapes</h3>
+        <p class="price">R 51.00</p>
+        <p>Fun for low-light engagement and tracking.</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="catalog-item">
+        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSs7bVKDYogvlfjTsoJGgFwQw5m3YwN9H6EDRl3TAKYVFWw4SZksDDj3cft5GY1jpl5Op6wi1CtBLiomoX9OaCK1WxY7696h1tPr2ZJUQel7JI4n71v0QV0" alt="Mirror Activity Toy">
+        <h3>Mirror Activity Toy</h3>
+        <p class="price">R 300.00</p>
+        <p>Encourages self-awareness and visual play.</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="catalog-item">
+        <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRtaOEsDh3tzbuek4Wc50Te3yp_ak1WvL7d3t4kuj7rtA3GI1XhhwcUh-iAqG0o25q4aVTEEv_BvRvH9nNQ2rzsFG8uEutGzeZLbfvY0jzQc28PKBs1GZzW9w&usqp=CAc" alt="Rainbow Projection Light">
+        <h3>Rainbow Projection Light</h3>
+        <p class="price">R 250.00</p>
+        <p>Stimulates visual interest in dark rooms.</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="catalog-item">
+        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQFipgj0r1BakqJVMhoXqktB51ocxHNULGq_GOWYgor07xEV9xFwLbKAF0vkt_ewMQnyAjaWP_6MpVGrh1Fpmul9ia52lstDaJ5IO7UcDdIsVAAGygyvbb4hnb8JJb0w4CF54wXmLI&usqp=CAc" alt="Visual Timer">
+        <h3>Visual Timer</h3>
+        <p class="price">R 279.00</p>
+        <p>Helps manage time using visual cues.</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="catalog-item">
+        <img src="data:image/webp;base64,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" alt="color sorting board">
+		<h3>color matching board</h3>
+        <p class="price">R 79.00</p>
+        <p>Develops pattern recognition and matching.</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="catalog-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRosicFacYpEk25opZBQN8-qJORQZFBkpfxqQ&s" alt="Spinning Light Wand">
+        <h3>Spinning Light Wand</h3>
+        <p class="price">R 100.00</p>
+        <p>Visual tracking with colorful spinning lights.</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="catalog-item">
+        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSgLfRLwKnoCEb3JdDsY5z1MmPBLgM1wgQizcnZe1F9giqjbdnewU0nYzs_N_6gk0neKmykAZt0cTOLNkG2FyxCEh4_OeZisfYZaTosmaEA9DK3FKi4C_MR1Oxszc40p9-GgbfkFK8&usqp=CAc" alt="Story Projector">
+        <h3>Story Projector</h3>
+        <p class="price">R 500.00</p>
+        <p>Projects animated stories for visual focus.</p>
+        <button>Add to Cart</button>
       </div>
     </div>
-  </aside>
+  </div>
+  <!-- =======================
+       CATALOG SECTION END
+       ======================= -->
 
   <script>
     function toggleMenu() {
-      const menu = document.getElementById("side-menu");
-      const isOpen = menu.classList.toggle("open");
-      menu.setAttribute("aria-hidden", !isOpen);
+      document.getElementById("side-menu").classList.toggle("open");
     }
 
     document.addEventListener("click", function(event) {
       const menu = document.getElementById("side-menu");
-      const toggle = event.target.closest(".menu-toggle, .shop-button");
-      if (
-        menu.classList.contains("open") &&
-        !menu.contains(event.target) &&
-        !toggle
-      ) {
+      const toggle = event.target.closest("button[onclick='toggleMenu()']");
+      if (menu.classList.contains("open") && !menu.contains(event.target) && !toggle) {
         menu.classList.remove("open");
-        menu.setAttribute("aria-hidden", "true");
       }
     });
-  </script>
-
-</body>
+  </script></body>
 </html>
